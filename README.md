@@ -77,18 +77,18 @@ The board takes a **centre-tapped AC input** on J2 (VAC+, GND, VAC−) and produ
 
 ![Schematic](docs/schematic.png)
 
-The full PDF is in [`Multi_Tone/Multi_Tone/Multi_Tone_Schematic.pdf`](Multi_Tone/Multi_Tone/Multi_Tone_Schematic.pdf).
+The full PDF is in [`Multi_Tone/Multi_Tone/Multi_Tone_Schematic.pdf`](Multi_Tone/Multi_Tone_Schematic.pdf).
 
 ## PCB layout
 
 | Layout (red = top copper, blue = bottom copper) | 3D render |
 |---|---|
-| ![PCB layout](Multi_Tone/Multi_Tone/Multi_TonePCBLayout.png) | ![3D render](Multi_Tone/Multi_Tone/Multi_Tone3D.png) |
+| ![PCB layout](Multi_Tone/Multi_TonePCBLayout.png) | ![3D render](Multi_Tone/Multi_Tone3D.png) |
 
 - **2-layer board, 125 × 85 mm,** with four mounting holes and a GND fill on both copper layers
 - **Easy to assemble by hand:** mostly through-hole parts. Seven resistors use large 2512 surface-mount pads (R9 to R14 in the LED drivers, plus the R16 0 Ω ground link)
 - **16 labelled test points** for probing every stage: AC input, both supply rails, the amplified signal (`V_AMP`), each filter output (`OUT_LOW/MID/HIGH`) and each transistor base (`BASE_LOW/MID/HIGH`)
-- **Clean design checks:** [`ERC_Clean.png`](Multi_Tone/Multi_Tone/ERC_Clean.png) and [`DRC_Clean.png`](Multi_Tone/Multi_Tone/DRC_Clean.png)
+- **Clean design checks:** [`ERC_Clean.png`](Multi_Tone/ERC_Clean.png) and [`DRC_Clean.png`](Multi_Tone/DRC_Clean.png)
 
 ## Bring-up and testing
 
